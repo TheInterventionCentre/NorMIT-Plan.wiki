@@ -1,1 +1,1 @@
-Description of Resection Planning module
+The Resection Planning module allows you to place a resection plane in a parenchyma model, and then gives you the capability to deform it in several intuitive ways. 
