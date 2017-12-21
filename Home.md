@@ -4,6 +4,6 @@ This extention for Slicer currently contains two modules:
 * [Vessel Segmentation](https://github.com/TheInterventionCentre/NorMIT-Plan/wiki/Vessel-Segmentation)
 * [Resection Planning](https://github.com/TheInterventionCentre/NorMIT-Plan/wiki/Resection-Planning)
 
-Dashboard: 
+We currently run tests using CircleCI and the results of the tests are uploaded to the dashboard seen here:
 http://my.cdash.org/index.php?project=NorMIT-Plan+Extension
 
