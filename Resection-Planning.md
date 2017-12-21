@@ -1,1 +1,1 @@
-The Resection Planning module allows you to place a resection plane in a parenchyma model, and then gives you the capability to deform it in several intuitive ways. 
+The Resection Planning module allows you to place a resection plane in a parenchyma model. This plane can be deformed in intuitive ways to create the planned liver resection (particularly for parenchymal sparing techniques). 
