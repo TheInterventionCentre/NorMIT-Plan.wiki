@@ -6,6 +6,7 @@ This extention for Slicer currently contains two modules:
 
 This [module can be built](https://www.slicer.org/wiki/Documentation/Nightly/Developers/Build_Module) against a compiled version of Slicer 4.8, and then linked in the Slicer settings under "additional module paths":
 _Path/To/Build_/NorMIT-Plan/lib/Slicer-4.8/qt-loadable-modules
+
 ![](https://data.kitware.com/api/v1/file/5a3d71398d777f5e872f7575/download?contentDisposition=inline)
 
 We currently compile and run tests using CircleCI (when new commits are pushed) and the results of the tests are uploaded to the dashboard seen here:
