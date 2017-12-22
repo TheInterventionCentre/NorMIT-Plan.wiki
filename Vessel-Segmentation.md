@@ -20,8 +20,11 @@ Then, you should select the preprocessed image as your active volume. If you are
 **Vessel Segmentation**
 
 Choose the appropriate radio button for segmenting the hepatic or portal vein. Then, click the "_place 2 seeds_" button. You should then find a location to mark the start of the vessel segmentation (from the top of the vessel down); the first time you click on the image you will be placing a seed to mark the start and the second time you click you will give a point slightly further down the vessel to indicate a direction for the segmentation.
+![](https://data.kitware.com/api/v1/item/5a3d35af8d777f5e872f755c/download?contentDisposition=inline)
 
 Once you are happy with the 2 seeds you have placed (you can click the button again to remove them and place them again) you can click the "_segment vessels_" button to run the segmentation algorithm. You should see the output as both a label map overlayed on the image, as well as a 3D model. 
+![](https://data.kitware.com/api/v1/item/5a3d360a8d777f5e872f755f/download?contentDisposition=inline)
+
 
 **Hepatic and Portal Splitting**
  
