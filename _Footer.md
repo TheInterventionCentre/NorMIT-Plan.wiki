@@ -1,0 +1,1 @@
+Copyright (c) 2017, The Intervention Centre, Oslo University Hospital
