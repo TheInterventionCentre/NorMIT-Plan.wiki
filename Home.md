@@ -11,7 +11,7 @@ They should then be available under Normit-Plan in the modules dropdown:
 
 ![](https://data.kitware.com/api/v1/file/5a3d71398d777f5e872f7575/download?contentDisposition=inline)
 
-It should, in the future also be able to download a binary of Slicer that contains the extension [here](http://normit.no/nedlasting/). However, currently this version is old and does not contain the vessel segmentation module. 
+It should, in the future also be able to download a binary of Slicer that contains the extension [here](http://normit.no/nedlasting/). However, the version currently available for download is old and does not contain the vessel segmentation module. 
 
 We currently compile and run tests using CircleCI (when new commits are pushed) and the results of the tests are uploaded to the dashboard seen here:
 
