@@ -29,3 +29,4 @@ Once you are happy with the 2 seeds you have placed (you can click the button ag
 **Hepatic and Portal Splitting**
  
 If you get areas where the hepatic and portal overlap, you can use this tool to assign the overlapping areas to one particular vein. If you click the "_merge segmentations_" button, you will get a merged label map where the overlapping areas are purple. Then, use the radio buttons to select either hepatic or portal and click the "_place seed_" button and place the seed in the purple overlapp area you wish to assign. In order to finalize assigning that area to one particular vein you must then click the "_run seed assignment_" button.
+![](https://data.kitware.com/api/v1/item/5a3d3a868d777f5e872f7562/download?contentDisposition=inline)
