@@ -15,7 +15,5 @@ The modules should then be available under NorMIT-Plan in the modules dropdown:
 
 It should, in the future, also be able to download a binary of Slicer that contains the extension [here](http://normit.no/nedlasting/). However, the version currently available for download is old and does not contain the vessel segmentation module. 
 
-We currently compile and run tests using CircleCI (when new commits are pushed) and the results of the tests are uploaded to the dashboard seen here:
-
-http://my.cdash.org/index.php?project=NorMIT-Plan+Extension
+We currently compile and run tests using CircleCI (when new commits are pushed) and the results of the tests are uploaded to the dashboard seen [here](http://my.cdash.org/index.php?project=NorMIT-Plan+Extension).
 
