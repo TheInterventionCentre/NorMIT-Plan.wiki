@@ -9,4 +9,6 @@ The UI on the sidebar for the Vessel Segmentation module looks like this:
 ![](https://data.kitware.com/api/v1/item/5a3d2e708d777f5e872f7556/download?contentDisposition=inline)
 
 The first thing you need to do is load an image, and then select it as the active volume.
-Then you can change the parameters for preprocessing the image, and press the "pre-process image" button. 
+Then you can change the parameters for preprocessing the image, and press the "pre-process image" button.
+![](https://data.kitware.com/api/v1/item/5a3d2f758d777f5e872f7559/download?contentDisposition=inline)
+ 
