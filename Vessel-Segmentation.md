@@ -8,7 +8,7 @@ Below is a short tutorial:
 The UI on the sidebar for the Vessel Segmentation module looks like this:
 ![](https://data.kitware.com/api/v1/item/5a3d2e708d777f5e872f7556/download?contentDisposition=inline)
 
-The first thing you need to do is load an image, and then select it as the active volume.
-Then you can change the parameters for preprocessing the image, and press the "pre-process image" button.
+The first thing you need to do is load an image, and then select it as the active volume (at the top of the module's UI).
+Then you can change the parameters for preprocessing the image, and press the "pre-process image" button. The preprocessing may take some time to run, depending on the size of the image it may take several minutes but will be much faster if the ITK in Slicer is compiled with GPU acceleration turned on.
 ![](https://data.kitware.com/api/v1/item/5a3d2f758d777f5e872f7559/download?contentDisposition=inline)
  
