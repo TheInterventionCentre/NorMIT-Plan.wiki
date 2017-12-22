@@ -1,5 +1,5 @@
 * [[Home]]
 * [[Vessel Segmentation]]
-  - [[Tutorial|Tutorial VS]]
+  - [[Tutorial|Vessel Segmentation Tutorial]]
 * [[Resection Planning]]
-  - [[Tutorial|Tutorial RP]]
+  - [[Tutorial|Resection Planning Tutorial]]
