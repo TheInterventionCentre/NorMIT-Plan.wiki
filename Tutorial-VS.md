@@ -1,5 +1,3 @@
-### Below is a short tutorial:
-
 The UI on the sidebar for the Vessel Segmentation module looks like this:
 ![](https://data.kitware.com/api/v1/item/5a3d2e708d777f5e872f7556/download?contentDisposition=inline)
 
