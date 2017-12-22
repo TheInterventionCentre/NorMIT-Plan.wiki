@@ -1,4 +1,5 @@
 Welcome to the NorMIT-Plan wiki!
+
 NorMIT-plan is designed to support the pipeline of taking pre-operative liver images and creating 3D models from them, then using them to plan a liver resection.
 
 This extention for Slicer currently contains two modules:
