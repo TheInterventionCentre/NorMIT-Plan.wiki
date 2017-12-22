@@ -21,5 +21,8 @@ Then, you should select the preprocessed image as your active volume. If you are
 
 Choose the appropriate radio button for segmenting the hepatic or portal vein. Then, click the "_place 2 seeds_" button. You should then find a location to mark the start of the vessel segmentation (from the top of the vessel down); the first time you click on the image you will be placing a seed to mark the start and the second time you click you will give a point slightly further down the vessel to indicate a direction for the segmentation.
 
+Once you are happy with the 2 seeds you have placed (you can click the button again to remove them and place them again) you can click the "_segment vessels_" button to run the segmentation algorithm. You should see the output as both a label map overlayed on the image, as well as a 3D model. 
+
 **Hepatic and Portal Splitting**
  
+If you get areas where the hepatic and portal overlap, you can use this tool to assign the overlapping areas to one particular vein. If you click the "_merge segmentations_" button, you will get a merged label map where the overlapping areas are purple. Then, use the radio buttons to select either hepatic or portal and click the "_place seed_" button and place the seed in the purple overlapp area you wish to assign. In order to finalize assigning that area to one particular vein you must then click the "_run seed assignment_" button.
