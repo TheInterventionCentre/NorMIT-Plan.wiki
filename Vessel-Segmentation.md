@@ -2,3 +2,11 @@ The Vessel Segmentation module allows you to:
 * Preprocess an image (usually a contrast enhanced image - from the late portal phase) to enhance the visibility of vessels 
 * Place 2 seeds (1st for location, 2nd for direction) inside the vessels and create segmentations of the portal and hepatic vessels starting from the seed location
 * Place 1 seed in an overlapping area between portal and hepatic segmentations, in order to assign it to either portal or hepatic
+
+Below is a short tutorial:
+
+The UI on the sidebar for the vessel segmentation model looks like this:
+![](https://data.kitware.com/api/v1/item/5a3d2e708d777f5e872f7556/download?contentDisposition=inline)
+
+The first thing you need to do is load an image, and then select it as the active volume.
+Then you can change the parameters for preprocessing the image, and press the "pre-process image" button. 
