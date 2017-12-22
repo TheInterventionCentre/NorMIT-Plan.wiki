@@ -6,7 +6,7 @@ This extention for Slicer currently contains two modules:
 * [Vessel Segmentation](https://github.com/TheInterventionCentre/NorMIT-Plan/wiki/Vessel-Segmentation)
 * [Resection Planning](https://github.com/TheInterventionCentre/NorMIT-Plan/wiki/Resection-Planning)
 
-This [extension can be built](https://www.slicer.org/wiki/Documentation/Nightly/Developers/Build_Module) against a compiled version of Slicer 4.8, and then linked in the Slicer settings under "additional module paths":
+The [extension can be built](https://www.slicer.org/wiki/Documentation/Nightly/Developers/Build_Module) against a compiled version of Slicer 4.8, and then linked in the Slicer settings under "additional module paths":
 _Path/To/Build_/NorMIT-Plan/lib/Slicer-4.8/qt-loadable-modules
 
 The modules should then be available under NorMIT-Plan in the modules dropdown:
