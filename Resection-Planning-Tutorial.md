@@ -1,2 +1,2 @@
-An initial resection plane, before adjustment.
+An initial resection plane, before adjustment (is "bezier surface", thus can be deformed to be shapes that make sense for parenchymal sparing).
 ![](https://data.kitware.com/api/v1/file/5a3d744a8d777f5e872f7578/download?contentDisposition=inline)
