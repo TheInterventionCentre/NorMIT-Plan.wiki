@@ -1,2 +1,2 @@
-An initial resection plane, before adjustment (is a [bezier surface](https://www.duo.uio.no/bitstream/handle/10852/58507/1-s2.0-S0169260716306861-main.pdf?sequence=1&isAllowed=y), thus can be deformed into suitable shapes for liver resection planning).
+An initial resection plane, before adjustment (the plane is a [bezier surface](https://www.duo.uio.no/bitstream/handle/10852/58507/1-s2.0-S0169260716306861-main.pdf?sequence=1&isAllowed=y), thus can be deformed into suitable shapes for liver resection planning).
 ![](https://data.kitware.com/api/v1/file/5a3d744a8d777f5e872f7578/download?contentDisposition=inline)
